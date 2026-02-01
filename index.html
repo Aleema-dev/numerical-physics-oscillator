@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Damped Harmonic Oscillator | MPhil Computational Physics Model</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Damped Harmonic Oscillator Simulation</h1>
+        <p>
+            Numerical solution of the second-order differential equation 
+            m(d²x/dt²) + c(dx/dt) + kx = 0
+        </p>
+    </header>
+
+    <section class="inputs">
+
+        <input id="mass" type="number" step="any" placeholder="Mass (kg)" value="1">
+        <input id="damping" type="number" step="any" placeholder="Damping Coefficient (c)" value="0.2">
+        <input id="spring" type="number" step="any" placeholder="Spring Constant (k)" value="5">
+        <input id="x0" type="number" step="any" placeholder="Initial Displacement (x₀)" value="1">
+        <input id="v0" type="number" step="any" placeholder="Initial Velocity (v₀)" value="0">
+        <input id="tmax" type="number" step="any" placeholder="Maximum Time (s)" value="10">
+        <input id="dt" type="number" step="any" placeholder="Time Step (Δt)" value="0.01">
+
+    </section>
+
+    <button onclick="runModel()">Run Simulation</button>
+
+    <section class="output">
+        <canvas id="plot" width="900" height="450"></canvas>
+    </section>
+
+    <footer style="text-align:center; margin-top:30px; font-size:13px; color:#6b7c93;">
+        Numerical Time Integration Model | Aleema Fatima
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
